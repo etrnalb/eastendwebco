@@ -1,8 +1,9 @@
 /* Hallmark · shape: Workbench · genre: editorial · theme: Formwork (deal 2/3, seed web-agency-plumbers-electricians-76ef·cc96af4b·2026-12-21·r0) · job: hire · draw: 8dc57d
  * hero: Stage (swapped from Corridor: the user's reference leads with a real site beside the head) · nav: edge-aligned, a disclosure menu under 60rem · footer: mast · imagery: product, example-site screenshots (local captures) · signature: the example sites on a phone, call bar showing, in the hero · formwork: night pour top and mast, cast body, accent from agency.json
- * axes: mid/display-condensed/warm · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+ * axes: light/display-condensed/warm (paper lifted from concrete grey to warm off-white at the user's request) · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, the head could sit on another agency's page; the free preview is the one offer only this pipeline makes, so the head says it and the hero shows the preview on a phone */
 /* Hallmark · dismissed 58 · the 93-word window at y 4900 holds the four short answers under before you say yes and the closing line, each answer one sentence */
+/* Hallmark · waive 44c · the claim page is a checkout step: a short head keeps both plans and their buttons on the first screen */
 /* Hallmark · dismissed 25 · the pour steps' 32ch lines are one-sentence captions under a stage name */
 @font-face { font-family: "Oswald"; src: url("fonts/oswald.woff2") format("woff2"); font-weight: 200 700; font-display: swap; }
 @font-face { font-family: "Archivo"; src: url("fonts/archivo.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
@@ -17,10 +18,10 @@
   --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
   --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100;
-  --color-paper: oklch(74% 0.008 80); --color-paper-2: oklch(69% 0.009 80); --color-paper-3: oklch(64% 0.01 80);
-  --color-plate: oklch(82% 0.007 80); --color-plate-ink: oklch(95% 0.006 80);
-  --color-ink: oklch(18% 0.005 270); --color-ink-2: oklch(28% 0.006 80); --color-muted: oklch(31.5% 0.008 80);
-  --color-rule: oklch(64% 0.01 80);
+  --color-paper: oklch(96% 0.008 80); --color-paper-2: oklch(92% 0.011 80); --color-paper-3: oklch(84% 0.012 80);
+  --color-plate: oklch(99% 0.004 80); --color-plate-ink: oklch(95% 0.006 80);
+  --color-ink: oklch(18% 0.005 270); --color-ink-2: oklch(32% 0.008 80); --color-muted: oklch(42% 0.01 80);
+  --color-rule: oklch(84% 0.012 80);
   --color-night: oklch(24% 0.006 270); --color-night-2: oklch(32% 0.007 270); --color-night-3: oklch(44% 0.008 270); --color-night-ink: oklch(95% 0.006 80); --color-night-muted: oklch(80% 0.008 80);
   --color-accent: #ea580c; --color-accent-ink: var(--color-ink);
   --color-accent-deep: color-mix(in oklab, var(--color-accent) 72%, var(--color-ink));
